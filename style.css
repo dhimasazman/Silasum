@@ -492,6 +492,8 @@ body {
   border: 1px solid #0d2b45;
   border-radius: 4px;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 
 .sub-header {
@@ -536,6 +538,7 @@ body {
   padding: 5px;
   font-weight: 700;
   font-size: 0.78rem;
+  margin-top: auto;
 }
 
 .sub-footer > span {
