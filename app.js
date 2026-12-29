@@ -250,6 +250,7 @@ function updateInfographicValues() {
     { in: "regBIIa", out: "out-regBIIa" },
     { in: "regBIIb", out: "out-regBIIb" },
     { in: "regBIII", out: "out-regBIII" },
+    { in: "regBIIIs", out: "out-regBIIIs" },
     { in: "regSH", out: "out-regSH" },
     { in: "jkLaki", out: "out-jkLaki" },
     { in: "jkPerempuan", out: "out-jkPerempuan" },
