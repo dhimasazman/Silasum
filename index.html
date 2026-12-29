@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Silasum - Sistem Laporan Harian Lapas Kelas IIB Sumedang</title>
+  <title>Silasum - Sistem Laporan Harian Lapas Sumedang</title>
   
   <link rel="icon" type="image/png" href="logo1.png">
   <link rel="manifest" href="manifest.json">
@@ -132,7 +132,9 @@
               <div class="form-group"><label for="regBIIa">BIIa</label><input type="number" class="regB" id="regBIIa" value="0" min="0"></div>
               <div class="form-group"><label for="regBIIb">BIIb</label><input type="number" class="regB" id="regBIIb" value="0" min="0"></div>
               <div class="form-group"><label for="regBIII">BIII</label><input type="number" class="regB" id="regBIII" value="0" min="0"></div>
-              <div class="form-group"><label for="regSH">SH (Seumur Hidup)</label><input type="number" class="regB" id="regSH" value="0" min="0"></div>
+              <div class="form-group"><label for="regBIIIs">BIIIs</label><input type="number" class="regB" id="regBIIIs" value="0" min="0"></div>
+              <div class="form-group"><label for="regSH">S.H.</label><input type="number" class="regB" id="regSH" value="0" min="0"></div>
+              <div class="form-group"><label for="regMT">MT.</label><input type="number" class="regB" id="regMT" value="0" min="0"></div>
             </div>
           </div>
         </div>
@@ -270,7 +272,8 @@
     <!-- Footer Web Form -->
     <footer class="app-footer">
       <p>Dibuat dengan ❤️</p>
-      <p>© 2026 Magang Hub - All rights reserved.</p>
+      <p>© 2026 Magang Hub - Angkatan 2 - Batch 1.</p>
+      <p> All rights reserved.</p>
     </footer>
   </div>
 
@@ -285,7 +288,7 @@
         </div>
         <div class="header-text">
           <h2> Silasum</h2>
-          <p>Sistem Laporan Harian Lapas Kelas IIB Sumedang</p>
+          <p>Laporan Harian Lapas Kelas IIB Sumedang</p>
         </div>
       </div>
 
@@ -322,11 +325,13 @@
             <div class="card-body row-flex">
               <div class="sub-table">
                 <div class="sub-header">REGISTER A (TAHANAN)</div>
-                <div class="sub-row"><span>AI</span><span>:</span><span id="out-regAI">0</span><span>Orang</span></div>
-                <div class="sub-row"><span>AII</span><span>:</span><span id="out-regAII">0</span><span>Orang</span></div>
-                <div class="sub-row"><span>AIII</span><span>:</span><span id="out-regAIII">0</span><span>Orang</span></div>
-                <div class="sub-row"><span>AIV</span><span>:</span><span id="out-regAIV">0</span><span>Orang</span></div>
-                <div class="sub-row"><span>AV</span><span>:</span><span id="out-regAV">0</span><span>Orang</span></div>
+                <div class="sub-rows">
+                  <div class="sub-row"><span>AI</span><span>:</span><span id="out-regAI">0</span><span>Orang</span></div>
+                  <div class="sub-row"><span>AII</span><span>:</span><span id="out-regAII">0</span><span>Orang</span></div>
+                  <div class="sub-row"><span>AIII</span><span>:</span><span id="out-regAIII">0</span><span>Orang</span></div>
+                  <div class="sub-row"><span>AIV</span><span>:</span><span id="out-regAIV">0</span><span>Orang</span></div>
+                  <div class="sub-row"><span>AV</span><span>:</span><span id="out-regAV">0</span><span>Orang</span></div>
+                </div>
                 <div class="sub-footer"><span>JUMLAH</span><span>:</span><span id="out-totalRegA">0</span><span>Orang</span></div>
               </div>
               <div class="sub-table">
@@ -335,7 +340,9 @@
                 <div class="sub-row"><span>BIIa</span><span>:</span><span id="out-regBIIa">0</span><span>Orang</span></div>
                 <div class="sub-row"><span>BIIb</span><span>:</span><span id="out-regBIIb">0</span><span>Orang</span></div>
                 <div class="sub-row"><span>BIII</span><span>:</span><span id="out-regBIII">0</span><span>Orang</span></div>
-                <div class="sub-row"><span>SH</span><span>:</span><span id="out-regSH">0</span><span>Orang</span></div>
+                <div class="sub-row"><span>BIIIs</span><span>:</span><span id="out-regBIIIs">0</span><span>Orang</span></div>
+                <div class="sub-row"><span>S.H.</span><span>:</span><span id="out-regSH">0</span><span>Orang</span></div>
+                <div class="sub-row"><span>MT.</span><span>:</span><span id="out-regMT">0</span><span>Orang</span></div>
                 <div class="sub-footer"><span>JUMLAH</span><span>:</span><span id="out-totalRegB">0</span><span>Orang</span></div>
               </div>
             </div>
@@ -411,7 +418,7 @@
       </div>
 
       <div class="info-footer">
-        <p><strong>Lapas Sumedang</strong></p>
+        <p><strong>Lapas Kelas IIB Sumedang</strong></p>
         <p>Tertib - Agamis - Humanis - Unggul</p>
       </div>
 
